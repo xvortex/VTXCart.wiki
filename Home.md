@@ -1,5 +1,5 @@
 Here is some information on how to use all this.
-Thanks to [TwistedTom](https://github.com/TwistedTom) for brief info.
+Thanks to [Jim Westfall](https://github.com/jwestfall69) for brief info.
 
 You want to grab the zip file from [here](https://github.com/WeActStudio/MiniSTM32H7xx/tree/master/Soft)
 
