@@ -19,47 +19,47 @@ The sdcard should be formatted FAT. I've been using a 16G sandisk.
 
 The compiler will create the following rom files under the ROM folder
 
-crom-1
-crom-2
-mrom
-prom-1
-prom-2
-prom-3
-srom
-vrom
+* crom-1
+* crom-2
+* mrom
+* prom-1
+* prom-2
+* prom-3
+* srom
+* vrom
 
 These are the roms that need to be written to the flash chips. You will notice crom/prom's filenames don't match up with the expected filenames the PROG command is wanting. So you will need to
 
-install c1 flash chip in STM board
-copy crom-1 to the sdcard
-rename crom-1 to crom on the sdcard
-program the flash (and verify)
-install c2 flash chip in STM board
-copy crom-2 to the sdcard
-rename crom-2 to crom on the sdcard
-program flash (and verify)
+* install c1 flash chip in STM board
+* copy crom-1 to the sdcard
+* rename crom-1 to crom on the sdcard
+* program the flash (and verify)
+* install c2 flash chip in STM board
+* copy crom-2 to the sdcard
+* rename crom-2 to crom on the sdcard
+* program flash (and verify)
 And the same type of thing for the proms
 
 The compiler will also create the following verilog include files in the Verilog folder
 
-ix_c.inc
-ix_p.inc
-ix_v.inc
+* ix_c.inc
+* ix_p.inc
+* ix_v.inc
 
-ix_c.inc needs to be copied to CPLD/XXX/CHA_CP1/rtl/ directory
-ix_p.inc needs to be copied to CPLD/XXX/PROG_CP1/rtl/ directory
-ix_v.inc needs top be copied to CPLD/XXX/PROG_PCM2/rtl/ directory
+* ix_c.inc needs to be copied to CPLD/XXX/CHA_CP1/rtl/ directory
+* ix_p.inc needs to be copied to CPLD/XXX/PROG_CP1/rtl/ directory
+* ix_v.inc needs top be copied to CPLD/XXX/PROG_PCM2/rtl/ directory
 
 Where XXX is either AES or MVS depending on your 161in1 cart.
 
 The pinout of the jtag connector on the 161in1 boards is
 
-pin 1 = VCC (3.3V)
-pin 2 = GND
-pin 3 = TCK
-pin 4 = TDO
-pin 5 = TDI
-pin 6 = TMS
+* pin 1 = VCC (3.3V)
+* pin 2 = GND
+* pin 3 = TCK
+* pin 4 = TDO
+* pin 5 = TDI
+* pin 6 = TMS
 
 You would need to wire up the jtag connector to the usb blaster based on that. I didn't program my CPLDs with a usb blaster so someone else will need to help with that.
 
